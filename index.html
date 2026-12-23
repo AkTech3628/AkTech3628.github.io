@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Akshay Bornare, Full Stack AI Developer</title>
+<meta name="claude:search" content="Personal portfolio of Akshay Bornare, a Full Stack AI Developer. Shows coding profiles, projects, experience, skills, education and contact links, with a sidebar layout and a light and dark theme, with animations.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f9fc;--fg:#14213d;--mu:#56617a;--ac:#2743d6;--on:#fff;--ln:#d9dfec;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101729;--fg:#e8ecf8;--mu:#a5afc9;--ac:#93a6ff;--on:#101729;--ln:#2a3553;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101729;--fg:#e8ecf8;--mu:#a5afc9;--ac:#93a6ff;--on:#101729;--ln:#2a3553;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(3rem,9vw,5.5rem);font-weight:800;letter-spacing:-.03em}h2{font-size:2rem}h3{font-size:1.25rem}
+a{color:var(--ac)}a:focus-visible,button:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+nav{position:fixed;top:0;bottom:0;left:0;width:220px;padding:calc(32px + env(safe-area-inset-top,0px)) 24px 24px;border-right:1px solid var(--ln);display:flex;flex-direction:column;gap:12px}
+nav a{text-decoration:none;color:var(--fg);font-weight:600}
+main{margin-left:220px;padding:0 6vw;max-width:1060px}section{padding:64px 0;border-bottom:1px solid var(--ln)}
+.lead{font-size:1.25rem;max-width:60ch}.m{color:var(--mu)}
+.links{display:flex;flex-wrap:wrap;gap:20px}
+.b,button{display:inline-block;margin:0 10px 8px 0;padding:8px 16px;border:2px solid var(--ac);border-radius:8px;background:none;color:var(--ac);font:600 1rem Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer}.p{background:var(--ac);color:var(--on)}
+article{padding:24px 0;border-top:1px solid var(--ln)}article p{max-width:68ch}
+.row{display:grid;grid-template-columns:200px 1fr;gap:16px}.row p{margin:0 0 16px}
+li{margin-bottom:10px;max-width:68ch}
+@media(max-width:760px){nav{position:static;width:auto;flex-direction:row;flex-wrap:wrap;border:0;padding:16px 6vw}main{margin:0}.row{grid-template-columns:1fr;gap:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+body::before{content:"";position:fixed;inset:-20%;z-index:-1;background:radial-gradient(circle at 20% 25%,#5b6cff55,transparent 35%),radial-gradient(circle at 80% 20%,#e04fd944,transparent 32%),radial-gradient(circle at 65% 85%,#12c7b744,transparent 35%);animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(8%,-6%) scale(1.15)}}
+h1{background:linear-gradient(90deg,var(--fg),var(--ac),#d946ef,var(--fg));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite;padding-bottom:.1em}
+@keyframes shine{to{background-position:-300% 0}}
+.av{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;font:800 2rem "Bricolage Grotesque",sans-serif;color:#fff;background:linear-gradient(135deg,#2743d6,#d946ef);animation:float 4s ease-in-out infinite;margin-bottom:24px}
+@keyframes float{50%{transform:translateY(-12px)}}
+#type{font:600 1.5rem "Bricolage Grotesque",sans-serif;color:var(--ac);min-height:1.6em;margin:0}#type::after{content:"|";animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+.tick{overflow:hidden;white-space:nowrap;border-block:1px solid var(--ln);padding:14px 0;margin-top:32px}.tick div{display:inline-block;animation:run 24s linear infinite;font-weight:600;word-spacing:.3em}.tick span{padding-right:40px}@keyframes run{to{transform:translateX(-50%)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card,article{transition:transform .25s,border-color .25s,box-shadow .25s}
+.card{display:block;padding:24px;border:1px solid var(--ln);border-radius:16px;background:var(--bg);color:var(--fg);text-decoration:none;border-top:5px solid var(--c)}
+.card b{display:block;font:800 1.4rem "Bricolage Grotesque",sans-serif}.card strong{display:block;font-size:2.4rem;color:var(--ac)}
+.card:hover,article:hover{transform:translateY(-6px);box-shadow:0 14px 34px #2743d633;border-color:var(--c,var(--ac))}
+article{border:1px solid var(--ln);border-radius:16px;padding:24px;margin-bottom:20px;background:var(--bg)}
+section{overflow-wrap:anywhere}.grid>*,.row>*{min-width:0}
+nav a.on{color:var(--ac);padding-left:8px;border-left:3px solid var(--ac)}nav a{transition:padding .2s}
+#bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:4px;width:0;background:linear-gradient(90deg,#2743d6,#d946ef);z-index:9}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.js section>*{opacity:1!important;transform:none!important}}
+
+:root,:root[data-theme="dark"]{--bg:#0d0a24;--fg:#f3f1ff;--mu:#b5b0d6;--ac:#a99bff;--on:#130d33;--ln:#2d2759;color-scheme:dark}
+:root[data-theme="light"]{--bg:#f8f7ff;--fg:#18123d;--mu:#57527a;--ac:#5236d9;--on:#fff;--ln:#ddd8f5;color-scheme:light}
+#home{min-height:90vh;display:flex;flex-direction:column;justify-content:center;gap:40px}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}.hero>*{min-width:0}
+h1{font-size:clamp(3.5rem,8vw,6.5rem);line-height:.95}
+.pill{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--ln);border-radius:99px;padding:6px 16px}.pill i{width:10px;height:10px;border-radius:50%;background:#22c55e;animation:blink 1s infinite alternate}
+.code{background:#161138;color:#f3f1ff;border:1px solid #4b3fa0;border-radius:18px;padding:20px;box-shadow:0 0 70px #7c5cff66;animation:float 6s ease-in-out infinite}.code pre{margin:12px 0 0;font:14px/1.9 ui-monospace,monospace;white-space:pre-wrap}.code span{color:#f472b6}.code em{color:#67e8f9;font-style:normal}
+.dots i{display:inline-block;width:11px;height:11px;border-radius:50%;background:#f472b6;margin-right:7px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:16px;border-top:1px solid var(--ln);padding-top:24px}.stats b{display:block;font:800 2.4rem "Bricolage Grotesque",sans-serif;color:var(--ac)}
+.big{font:800 clamp(1.8rem,4vw,3rem)/1.2 "Bricolage Grotesque",sans-serif;max-width:22ch}
+#about .grid{margin-top:28px}
+@media(max-width:1000px){.hero{grid-template-columns:1fr}}
+.chess{display:flex;gap:32px;align-items:center;flex-wrap:wrap;margin-top:32px;padding:32px;border-radius:20px;border:1px solid var(--ac);background:var(--bg);box-shadow:0 0 50px #7c5cff44}.board{width:180px;height:180px;border-radius:12px;background:repeating-conic-gradient(#e9e6ff 0 25%,#5236d9 0 50%) 0 0/45px 45px;display:grid;place-items:center}.board span{font-size:110px;line-height:1;color:#fff;text-shadow:0 0 6px #000,0 0 18px #000;animation:float 3s ease-in-out infinite}.chess>div:last-child{flex:1;min-width:220px}.chess h3{font-size:2rem}
+</style></head><body>
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#coding">Coding profiles</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a><button id="t" type="button">Switch theme</button></nav>
+<main>
+<section id="home"><div class="hero"><div>
+<p class="pill"><i></i>Coder and chess player, Mumbai</p>
+<h1>Akshay<br>Bornare</h1><p id="type">Full Stack AI Developer</p>
+<p class="lead">I build fast, secure web applications from the React screen to the database, with a focus on AI.</p>
+<p><a class="b p" href="#projects">See my projects</a><a class="b" href="#contact">Hire me</a></p><p class="links"><a class="" href="https://github.com/AkTech3628" target="_blank" rel="noopener">GitHub</a><a class="" href="https://leetcode.com/u/g3dFB7CGd0/" target="_blank" rel="noopener">LeetCode</a><a class="" href="https://www.geeksforgeeks.org/profile/akshaybor3e16?tab=activity" target="_blank" rel="noopener">GeeksforGeeks</a><a class="" href="https://www.hackerrank.com/akshaybornare281/hackos" target="_blank" rel="noopener">HackerRank</a><a href="mailto:akshaybornare2836@gmail.com">Email</a></p></div>
+<div class="code" aria-hidden="true"><div class="dots"><i></i><i></i><i></i></div><pre><span>const</span> akshay = {
+  role: <em>"Full Stack AI Developer"</em>,
+  frontend: [<em>"React"</em>],
+  backend: [<em>"Node.js"</em>, <em>"Express"</em>],
+  data: [<em>"MongoDB"</em>, <em>"Redis"</em>],
+  tools: [<em>"Docker"</em>, <em>"Kafka"</em>],
+  focus: [<em>"AI"</em>, <em>"Gen AI"</em>],
+  offline: <em>"Chess player ♞"</em>
+};</pre></div></div>
+<div class="stats"><div><b>100+</b>DSA problems solved</div><div><b>3</b>projects on GitHub</div><div><b>3★</b>HackerRank Java</div><div><b>Top 20</b>5th semester</div></div></section>
+<div class="tick" aria-hidden="true"><div><span>Java JavaScript Python React Node.js Express MongoDB Redis Docker Git Postman KafkaJS</span><span>Java JavaScript Python React Node.js Express MongoDB Redis Docker Git Postman KafkaJS</span></div></div><section id="about"><h2>About me</h2><p class="big">I turn ideas into working products, with secure logins, clean APIs and data that stays correct under pressure.</p>
+<p class="lead">I’m a CSE (AI &amp; ML) student at Lokmanya Tilak College of Engineering. I enjoy owning a feature from the first screen to deployment.</p>
+<div class="grid"><div class="card" style="--c:#8b5cf6"><b>Frontend</b>Responsive React interfaces with light and dark themes.</div><div class="card" style="--c:#06b6d4"><b>Backend</b>REST APIs with JWT, role-based access, Redis caching and Docker.</div><div class="card" style="--c:#ec4899"><b>AI</b>Artificial intelligence and generative AI, the focus of my degree and interests.</div></div><div class="chess"><div class="board" aria-hidden="true"><span>♞</span></div><div><h3>Coder by day, chess player by heart</h3><p class="lead">Chess trains the habits I bring to code: think ahead, weigh every move and stay calm when the position gets complicated.</p></div></div></section>
+<section id="coding"><h2>Coding profiles</h2><p class="m">100+ data structures and algorithms problems solved across LeetCode, GeeksforGeeks and HackerRank.</p><div class="grid"><a class="card" style="--c:#ffa116" href="https://leetcode.com/u/g3dFB7CGd0/" target="_blank" rel="noopener"><b>LeetCode</b><strong>DSA</strong>Problem solving practice</a><a class="card" style="--c:#2f8d46" href="https://www.geeksforgeeks.org/profile/akshaybor3e16?tab=activity" target="_blank" rel="noopener"><b>GeeksforGeeks</b><strong>DSA</strong>Practice and activity</a><a class="card" style="--c:#00b86b" href="https://www.hackerrank.com/akshaybornare281/hackos" target="_blank" rel="noopener"><b>HackerRank</b><strong>3 ★</strong>Java</a><a class="card" style="--c:#8b5cf6" href="https://github.com/AkTech3628" target="_blank" rel="noopener"><b>GitHub</b><strong>Code</strong>Projects and open-source work</a></div></section><section id="projects"><h2>Projects</h2><article><h3>AeroOps: flight operations platform</h3><p>Flight search, schedule management and an admin dashboard, with JWT login and separate user and admin access. Flight data syncs from the AviationStack API into MongoDB, with Redis caching.</p><p class="m">React, Vite, Node.js, Express, MongoDB, Redis, Docker, Vercel</p><p><a class="b" href="https://github.com/AkTech3628/AeroOps-Flight-Operations-Management-Platform" target="_blank" rel="noopener">View code</a><a class="b p" href="https://aeroops-flight-ops.vercel.app/login" target="_blank" rel="noopener">Open live app</a></p></article><article><h3>Mortgage calculator</h3><p>Computes EMI and total interest with input validation. Includes an NRI currency display mode, saved calculation history and light and dark themes.</p><p class="m">React, localStorage</p><p><a class="b" href="https://github.com/AkTech3628/Mortgage-calculator-web-app" target="_blank" rel="noopener">View code</a><a class="b p" href="https://mortgage-calculator-web-app-weld.vercel.app/" target="_blank" rel="noopener">Open live app</a></p></article><article><h3>PostCraft API</h3><p>A modular REST API for blogging, with JWT authentication, bcrypt password hashing and role-based access control.</p><p class="m">Node.js, Express, MongoDB</p><p><a class="b" href="https://github.com/AkTech3628/PostCraft-API" target="_blank" rel="noopener">View code</a></p></article></section>
+<section id="experience"><h2>Experience</h2><ul>
+<li>Built REST APIs in Node.js, Express and MongoDB using controllers, services and database models.</li>
+<li>Added JWT authentication, bcrypt hashing and role-based access control.</li>
+<li>Used Redis caching with expiry and invalidation, and MongoDB atomic operations to prevent duplicate seat bookings.</li>
+<li>Containerized backend services with Docker and tested APIs and edge cases in Postman.</li>
+<li>Resolved 2 issues in an organization’s open-source repository.</li></ul>
+<h3>Achievements</h3><ul><li>3 stars in Java on HackerRank.</li><li>Top 20 in the 5th semester exam with an 8.00 pointer.</li><li>Solved 100+ DSA problems on LeetCode, GeeksforGeeks and HackerRank.</li></ul></section>
+<section id="skills"><h2>Skills</h2><div class="row"><h3>Languages</h3><p>Java, JavaScript, Python</p></div><div class="row"><h3>Web</h3><p>React, Node.js, Express, Bootstrap, HTML, CSS</p></div><div class="row"><h3>Backend</h3><p>REST APIs, JWT, role-based access control, middleware, API integration</p></div><div class="row"><h3>Data</h3><p>MongoDB, Mongoose, Redis, TTL caching</p></div><div class="row"><h3>Tools</h3><p>Git, GitHub, Docker, Kafka, KafkaJS, Postman</p></div><div class="row"><h3>Fundamentals</h3><p>Data structures and algorithms, OOP, SOLID, low-level design</p></div><div class="row"><h3>Cloud</h3><p>AWS deployment fundamentals</p></div><div class="row"><h3>AI and generative AI</h3><p>Artificial intelligence, generative AI</p></div></section>
+<section id="education"><h2>Education</h2>
+<div class="row"><h3>2023 to now</h3><p><a class="" href="https://ltce.in/" target="_blank" rel="noopener">Lokmanya Tilak College of Engineering</a>, Navi Mumbai. B.Tech CSE (AI &amp; ML), semester VII.</p></div>
+<div class="row"><h3>2021 to 2023</h3><p><a class="" href="https://rktcollege.edu.in/" target="_blank" rel="noopener">R.K.T. College</a>, higher secondary.</p></div>
+<div class="row"><h3>2020</h3><p><a class="" href="https://bmschool.org/" target="_blank" rel="noopener">B.M. School</a>, secondary.</p></div></section>
+<section id="contact"><h2>Contact</h2><p>Email <a href="mailto:akshaybornare2836@gmail.com">akshaybornare2836@gmail.com</a></p><p class="links"><a class="" href="https://github.com/AkTech3628" target="_blank" rel="noopener">GitHub</a><a class="" href="https://leetcode.com/u/g3dFB7CGd0/" target="_blank" rel="noopener">LeetCode</a><a class="" href="https://www.geeksforgeeks.org/profile/akshaybor3e16?tab=activity" target="_blank" rel="noopener">GeeksforGeeks</a><a class="" href="https://www.hackerrank.com/akshaybornare281/hackos" target="_blank" rel="noopener">HackerRank</a><a href="mailto:akshaybornare2836@gmail.com">Email</a></p></section>
+</main>
+<script>
+var r=document.documentElement;
+try{var s=localStorage.getItem("t");if(s)r.dataset.theme=s}catch(e){}
+document.getElementById("t").onclick=function(){var d=r.dataset.theme?r.dataset.theme=="dark":matchMedia("(prefers-color-scheme: dark)").matches;r.dataset.theme=d?"light":"dark";try{localStorage.setItem("t",r.dataset.theme)}catch(e){}};
+</script><div id="bar"></div><script>
+var still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+if(!still&&"IntersectionObserver" in window){document.documentElement.classList.add("js");var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add("in")})},{rootMargin:"0px 0px -10% 0px"});document.querySelectorAll("section").forEach(function(s){io.observe(s)})}
+var w=["Full Stack AI Developer","Chess Player","Backend developer","CSE (AI & ML) student","Problem solver"],i=0,n=0,del=false,el=document.getElementById("type");
+function type(){var t=w[i];n+=del?-1:1;el.textContent=t.slice(0,n);var d=del?40:80;if(!del&&n==t.length){del=true;d=1500}else if(del&&n==0){del=false;i=(i+1)%w.length}setTimeout(type,d)}
+if(!still)type();
+addEventListener("scroll",function(){var m=document.documentElement.scrollHeight-innerHeight;document.getElementById("bar").style.width=(m?scrollY/m*100:0)+"%";var c="home";document.querySelectorAll("section").forEach(function(s){if(s.getBoundingClientRect().top<innerHeight/3)c=s.id});document.querySelectorAll("nav a").forEach(function(a){a.classList.toggle("on",a.hash=="#"+c)})},{passive:true});
+</script></body></html>
